@@ -4,4 +4,4 @@ Mouse : rotate camera arround watermelon  \
 Left Mouse click : cast a spell to kill enemy
 
 
-Once in Game Alt + F4 to close the game
+Once in Game Press Echap to close the game
